@@ -5,6 +5,18 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+        <!-- Objektiv Mk1, both themes. A <link> here, not an @import in CSS: it starts with the page
+             instead of after the stylesheet that would import it. -->
+        <link rel="preconnect" href="https://use.typekit.net" />
+        <link rel="preconnect" href="https://p.typekit.net" crossorigin />
+        <link rel="stylesheet" href="https://use.typekit.net/xqb2apx.css" />
+        <script>
+            // gardsign: the app's ground from the first paint (the green behind the sign-in card, the
+            // light panel ground elsewhere), not white until React has drawn the page.
+            (function (k) {
+                if (k && k.themeName === "gardsign") document.documentElement.style.backgroundColor = k.pageId === "login.ftl" ? "#2e431f" : "#f4f6f5";
+            })(window.kcContext);
+        </script>
     </head>
 
     <body>

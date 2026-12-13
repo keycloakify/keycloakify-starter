@@ -15,6 +15,12 @@ if (import.meta.env.DEV) {
 }
 */
 
+// The gardsign sign-in screen is drawn by React: fetch its chunk now, alongside KcPage's, instead of
+// after it. One round trip less before the card shows.
+if (window.kcContext?.themeName === "gardsign") {
+    void import("./login/gardsign/KcPageGardsign");
+}
+
 createRoot(document.getElementById("root")!).render(
     <StrictMode>
         {!window.kcContext ? (

@@ -1,0 +1,44 @@
+/* What app-auth.css cannot carry. */
+
+/* The app's bar, page and footer are children of body.au-body, its flex column; here React's root sits
+   in between. */
+#root {
+    display: contents;
+}
+
+/* The backdrop poster, which the app sets in its page template. */
+.au-bg {
+    background-image: var(--au-bg-land);
+}
+@media (orientation: portrait) {
+    .au-bg {
+        background-image: var(--au-bg-port);
+    }
+}
+
+/* Keycloak's own pages (register, update password, …): the app has none of these, so they wear its
+   parts. A label with Keycloak's required mark after it, on one line. */
+.au-labelrow {
+    display: flex;
+    gap: 3px;
+    margin: 0 0 11px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #16211c;
+}
+.au-labelrow .au-label {
+    margin: 0;
+}
+/* Keycloak's password reveal draws an icon font this theme does not load: the app's eye instead. */
+.au-eye-icon {
+    display: block;
+    width: 19px;
+    height: 19px;
+    background-color: currentColor;
+    -webkit-mask: var(--au-eye) center / contain no-repeat;
+    mask: var(--au-eye) center / contain no-repeat;
+    --au-eye: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='2.6'/%3E%3C/svg%3E");
+}
+.au-eye-icon--hide {
+    --au-eye: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='2.6'/%3E%3Cpath d='M4 20L20 4'/%3E%3C/svg%3E");
+}
