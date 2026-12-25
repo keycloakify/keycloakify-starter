@@ -4415,10 +4415,10 @@ jsonfile@^6.0.1:
     object.assign "^4.1.4"
     object.values "^1.1.6"
 
-keycloakify@^11.16.7:
-  version "11.16.7"
-  resolved "https://registry.yarnpkg.com/keycloakify/-/keycloakify-11.16.7.tgz#b1dd905be7643231a0884f708737e6dab0577569"
-  integrity sha512-FUyVAHDb/Rm8i1q4qC1reArvDJpJGTpLrmogdiOtO5vrRuuvWeONhiMGmjKiGpG0XMAc8dtuBRnKnDUvd/edzg==
+keycloakify@^11.16.8:
+  version "11.16.8"
+  resolved "https://registry.yarnpkg.com/keycloakify/-/keycloakify-11.16.8.tgz#9905ebded2cdffe4e64badf8dfa4c20ce2de498f"
+  integrity sha512-iMlUNoDi+0LjPEEBQsWZXahLsKFpw5iD3vJP+oeHTJ5MpPv8NN7jMzbbj16YMLRBgCQOOCWvRnjxs/qwRdT1Sw==
   dependencies:
     tsafe "^1.8.5"
 
